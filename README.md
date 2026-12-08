@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there 👋, I'm Varsha!
 
-<!--
-**varshaj711/varshaj711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science and Engineering student at Vidyavardhaka College of Engineering, Mysuru.
 
-Here are some ideas to get you started:
+💻 Interested in Software Development, Cloud Computing, and Generative AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Java, Data Structures & Algorithms, SQL, and core computer science concepts.
+
+🚀 Building projects and improving my problem-solving skills as I prepare for software engineering placements.
+
+### 🛠️ Technical Skills
+- **Languages:** Java, Python, JavaScript
+- **Database:** MySQL, MongoDB
+- **Web Technologies:** HTML, CSS, Node.js, Express.js
+- **Tools:** Git, GitHub, VS Code
+
+### 💻 Coding Profile
+- [LeetCode](https://leetcode.com/u/J_Varsha/)
+
+### 🚀 Projects
+- Smart Civic Intelligence
+- AI Farm Assistant
+- Blood Bank Management System
+
+### 📫 Connect with Me
+- GitHub: [@varshaj711](https://github.com/varshaj711)
